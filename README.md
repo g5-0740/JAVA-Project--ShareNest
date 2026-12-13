@@ -80,8 +80,9 @@ The platform encourages resource sharing, affordability, convenience and a more 
 | SQL | Database creation and operations |
 | VS Code | Development environment |
 
-## 4. Project Structure
+## 4. ## 4. Project Structure
 
+```text
 ShareNest/
 │
 ├── src/
@@ -115,7 +116,7 @@ ShareNest/
 ├── pom.xml
 ├── README.md
 └── .gitignore
-
+```
 
 ## 5. Database Design
 
