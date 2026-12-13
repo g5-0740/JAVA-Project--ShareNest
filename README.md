@@ -157,25 +157,21 @@ Make sure the following are installed:
 - Apache Maven
 - Visual Studio Code (or another Java-compatible IDE)
 
-### Step 1: Clone the Repository
 
-
-git clone https://github.com/g5-0740/ShareNest.git
-
-### Step 2: Open the Project
+### Step 1: Open the Project
 
 cd ShareNest
 
 Open the project folder in VS Code.
 
-### Step 3: Set Up the Database
+### Step 2: Set Up the Database
 
 1. Start your MySQL server.
 2. Open MySQL Workbench.
 3. Execute the SQL commands provided in `database.sql`.
 4. Make sure the database and required tables are created successfully.
 
-### Step 4: Configure Database Credentials
+### Step 3: Configure Database Credentials
 
 Create a file named `db.properties` inside:
 
@@ -183,23 +179,22 @@ src/main/resources/
 
 Add your local MySQL configuration:
 
-db.url=jdbc:mysql://localhost:3306/sharenest_cli?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
-db.username=root
-db.password=YOUR_MYSQL_PASSWORD
+`db.url=jdbc:mysql://localhost:3306/sharenest_cli?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata`
+`db.username=root`
+`db.password=YOUR_MYSQL_PASSWORD`
 
 Replace the placeholder with your own local MySQL password.
 
-**Important:** Never upload your actual `db.properties` file or database password to GitHub.
 
 ### Step 5: Compile the Project
 
 Open the VS Code terminal and execute:
 
-mvn clean compile
+`mvn clean compile`
 
 ### Step 6: Run ShareNest
 
-mvn exec:java "-Dexec.mainClass=in.sharenest.Main"
+`mvn exec:java "-Dexec.mainClass=in.sharenest.Main"`
 
 The ShareNest terminal application will start, and you can register, log in and explore its features.
 
